@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f2a1f;
+  color: #fbf7f2;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.count {
+  margin-top: 0;
+  color: #c9d8cf;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+/* Hvert hólf: perspective gefur hurðinni þrívídd þegar hún snýst */
+.cell {
+  position: relative;
+  aspect-ratio: 1;
+  perspective: 600px;
+}
+
+.inside {
+  position: absolute;
+  inset: 0;
+  padding: 0.5rem;
+  border-radius: 12px;
+  background: #fbf7f2;
+  color: #20232a;
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.inside p {
+  margin: 0;
+}
+
+.day-small {
+  font-weight: 700;
+  color: #b23a2e;
+}
+
+.door {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #f2c14e;
+  border-radius: 12px;
+  background: #b23a2e;
+  color: #fbf7f2;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.door:disabled {
+  cursor: default;
+}
+
+.day {
+  font-size: 2rem;
+  font-weight: 700;
+}
